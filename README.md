@@ -10,3 +10,5 @@ I have created Index.html file to link to all other .html pages they are as foll
 Setup Instructions:
 first Download the code from the Github repo,
 then run the index.html file.
+
+Live Netlify Link : https://t1-professional-portfolio-website.netlify.app/
