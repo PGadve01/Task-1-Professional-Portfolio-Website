@@ -1,14 +1,16 @@
-Project Purpose:
-Project Purpose is to Focus on Major Areas Of Frontend Development Which are;
-HTML5, CSS3, Flexbox, CSS Grid, Responsive Design, Github, Documentation.
+# Task-1-Professional-Portfolio-website
 
-Tools Used: I have Used Frontend Tech Stack Which is HTML5 and CSS3.
+1. Project title - Professional-Portfolio-website
+2. Objective- Majorly focus on clarity, structure and polished UI design.
+3. Tech stack - HTML5, CSS3
+4. Features implemented - Navigation Bar, Hero Section, Service Section, Contact Form.
+5. Setup or run instructions - ctr f5, run without debugging,
+6. Author details-
+7. Name: Pranit Pravin Gadve
+8. email: pranitgadve4work@gmail.com
+9. Location: Ahilyanagar
+10. Linkedin: https://www.linkedin.com/in/pranit-gadave-bb7bb2233/
+11. Live Netlify Link : https://t1-professional-portfolio-website.netlify.app/
 
-File Structure:
-I have created Index.html file to link to all other .html pages they are as follows : about.html, Blog Preview.html, contact.html, projects.html,Resume.html, Skills.html, Testimonials.html
 
-Setup Instructions:
-first Download the code from the Github repo,
-then run the index.html file.
 
-Live Netlify Link : https://t1-professional-portfolio-website.netlify.app/
